@@ -1,0 +1,131 @@
+.head {
+  background-color: rgb(142, 181, 215);
+  grid-area: header;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+.foot {
+  background-color: aliceblue;
+  grid-area: footer;
+  display: flex;
+  align-items: center;
+}
+.sbar {
+  background-image: linear-gradient(#404258, #474e68, #50577a, #6b728e);
+  grid-area: side;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  padding: 20px;
+}
+.maincontent {
+  background-image: linear-gradient(#662222, #842a3b, #a3485a, #e06b80);
+  grid-area: mc;
+}
+.parent {
+  display: grid;
+  height: 100vh;
+  grid-template-areas: "header header" "mc side" "footer footer";
+  grid-template-rows: 15% auto 10%;
+  grid-template-columns: auto 25%;
+}
+body {
+  margin: 0px;
+}
+.buttons {
+  background-color: #a3485a;
+  border: solid 2px #6b728e;
+  padding: 5px;
+  margin-right: 20px;
+  transition: background-color 2.7s 0.1s;
+}
+.buttons:hover {
+  background-color: rgb(58, 230, 230);
+}
+.buttons a:hover {
+  color: #000000;
+}
+.buttons a {
+  font-size: 20px;
+  color: aliceblue;
+  text-decoration: none;
+  font-family: "Acme", sans-serif;
+}
+.icon {
+  background-color: antiquewhite;
+  border: solid 3px black;
+  padding: 5px;
+  margin-left: 20px;
+  text-align: center;
+  transition: transform 2s 0.1s;
+}
+.icon:hover{
+  transform: scale(1.2);
+}
+.icon a {
+  font-size: 20px;
+  font-family: "Acme", sans-serif;
+  text-decoration: none;
+  color: black;
+}
+.lala {
+  width: 25%;
+  background-color: rgb(113, 175, 230);
+  border: solid 3px black;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  animation: cc 10s infinite;
+transition: transform 2s 0.1s;
+}
+.lala:hover{
+  transform: rotate(10deg);
+}
+.lala img {
+  width: 100%;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+.mom {
+  display: flex;
+  justify-content: space-around;
+}
+.lala p {
+  margin-left: 10px;
+  margin-right: 10px;
+}
+.lala h2 {
+  margin-left: 10px;
+}
+@keyframes cc {
+  20% {
+    background-color: #000b13;
+    color: white;
+  }
+  40% {
+    background-color: #031520;
+     color: white;
+  }
+  60% {
+    background-color: #04253d;
+     color: white;
+  }
+  80% {
+    background-color: #1a4866;
+     color: white;
+  }
+  100% {
+    background-color: #6796b5;
+  }
+}
+.maincontent h1 {
+  text-align: center;
+}
+.foot img {
+  width: 20px;
+  margin-left: 10px;
+}
+p {
+  font-size: 30px;
+  font-family: "Great Vibes", cursive;
+}

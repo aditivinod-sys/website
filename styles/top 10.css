@@ -1,0 +1,33 @@
+h1{
+    font-family: "Lobster Two", sans-serif;
+    margin-left: 20px;
+}
+li{
+    font-family: "Lobster Two", sans-serif;
+    font-size: 25px;
+
+}
+p{
+    font-family: "Dancing Script", cursive;
+    font-size: 20px;
+}
+body{
+    background-image: linear-gradient(#819A91,#A7C1A8,#D1D8BE,#EEEFE0);
+}
+.bg{
+    display: flex;
+    align-items:center ;
+    justify-content:flex-end;
+}
+.icons{
+    background-color: #6d886e;
+    border: solid 2px black ;
+    padding: 5px;
+    margin-right: 20px;
+}
+.icons a{
+    font-size: 20px;
+    color: black;
+    text-decoration: none;
+    font-family: "Acme", sans-serif;
+}

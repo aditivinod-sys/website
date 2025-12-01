@@ -1,0 +1,46 @@
+ul{
+    list-style-type: circle;
+}
+img{
+    width: 300px;
+    margin-top: 20px;
+}
+body{
+    background-image: linear-gradient(#3674B5,#578FCA,#A1E3F9,#D1F8EF);
+}
+p{
+  font-family: "Lobster Two", sans-serif; 
+  font-size: 20px;
+}
+li{
+    font-family: "Averia Gruesa Libre", system-ui;
+    
+}
+h1{
+    font-family:"Satisfy", cursive;
+    transition: transform 2s 0.1s;
+}
+h1:hover{
+    transform: translateX(40%);
+}
+.bg{
+    display: flex;
+    align-items:center ;
+    justify-content:flex-end;
+}
+.icons{
+    background-color: #1b5dc7;
+    border: solid 2px black ;
+    padding: 5px;
+    margin-right: 20px;
+}
+.icons a{
+    font-size: 20px;
+    color: black;
+    text-decoration: none;
+    font-family: "Acme", sans-serif;
+}
+.uhh{
+    font-size: 40px;
+}
+

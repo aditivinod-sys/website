@@ -1,0 +1,69 @@
+.pj {
+  width: 25%;
+  border: solid 5px;
+  font-size: 24px;
+  font-family: "Lobster Two", sans-serif;
+  padding: 20px;
+}
+.pj img {
+  width: 100%;
+}
+.pj h2 {
+  text-align: center;
+}
+.nico {
+  background-image: linear-gradient(#635985, #443c68, #393053, #18122b);
+  color: aliceblue;
+}
+.percy {
+  background-image: linear-gradient(#00a9ff, #89cff3, #a0e9ff, #cdf5fd);
+}
+.thalia {
+  background-image: linear-gradient(#404258, #474e68, #50577a, #6b728e);
+}
+.annabeth {
+  background-image: linear-gradient(#a86523, #e9a319, #fad59a, #fcefcb);
+}
+.zoe {
+  background-image: linear-gradient(#d6efd8, #80af81, #508d4e, #1a5319);
+}
+.artemis {
+  background-image: linear-gradient(#96a78d, #b6ceb4, #d9e9cf, #f0f0f0);
+}
+body {
+  background-color: #89cff3;
+}
+.parent {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  row-gap: 50px;
+}
+h1 {
+  text-align: center;
+  font-family: "Lobster Two", sans-serif;
+}
+.bg {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+.icons {
+  background-color: #da6811;
+  border: solid 2px black;
+  padding: 5px;
+  margin-right: 20px;
+  transition: background-color 2.7s 0.1s;
+}
+.icons:hover {
+  background-color: rgb(108, 18, 121);
+}
+.icons a:hover{
+  color: #da6811 ;
+}
+.icons a {
+  font-size: 20px;
+  color: rgb(108, 18, 121);
+  text-decoration: none;
+  font-family: "Acme", sans-serif;
+}

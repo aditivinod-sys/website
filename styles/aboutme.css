@@ -1,0 +1,35 @@
+body{
+    background-image:linear-gradient(#C599B6,#E6B2BA,#FAD0C4,#FFF7F3);
+    color: rgb(129, 27, 88);
+    padding: 20px;
+}
+p{ 
+font-family: "Lobster Two", sans-serif;
+}
+img{
+    width: 200px;
+     border-style:outset ;
+  border-color:deeppink ;
+  border-width: 10px;
+  transition: transform 2s 0.1s;
+}
+img:hover{
+    transform: skew(5deg);
+}
+.bg{
+    display: flex;
+    align-items:center ;
+    justify-content:flex-end;
+}
+.icons{
+    background-color: #E6B2BA;
+    border: solid 2px black ;
+    padding: 5px;
+    margin-right: 20px;
+}
+.icons a{
+    font-size: 20px;
+    color: black;
+    text-decoration: none;
+    font-family: "Acme", sans-serif;
+}
